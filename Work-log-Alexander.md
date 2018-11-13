@@ -15,8 +15,11 @@ description of work done this day:
 * made a basic API application(myAPI)on Heroku, for testing interaction between slac-dioalogflow-myAPI. was unsuccessful in making it work
 
 ### Day 3 (Tuesday 13 now. 2018) 
-work intervals: [08:30 to xxxx ,]  
-total time: xxxx hours  
+work intervals: [08:30 to 11:30 , 12:00 to 13:00, 21:00 to 23:30]  
+total time: 6,5 hours  
 description of work done this day:
 * successfully integrated slack and Dialogflow chat-bot on a permanent basis 
 * got the basic API application(myAPI)on Heroku functioning.
+* posting "joke" in slack channal now returns a chuch norris joke form this API
+* cleand up the code
+* pushed the code to GitHub
