@@ -1,6 +1,5 @@
 unassigned:
 * keep "/" updated with all program function
-* make "/" nicer with HTML
 * store stats in a DB (mogoDB(mlab) / sql / other) 
 * make a "keep alive" service for the heroku API dynamo (like clock-trigger)
 * write tests
@@ -9,3 +8,6 @@ unassigned:
 
 alexander:
 * make stat functionality for recording the usage of different API functionality
+
+Mats:    
+ * make "/" nicer with HTML - done
