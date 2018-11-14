@@ -8,7 +8,7 @@ Worked on:
 ***
 
 ### Day 2 - Wednesday, 14.11.18
-Times spent: x hours
+Times spent: 9 hours
 
 Worked on:    
  * Connected "dad jokes" to dialogflow.
@@ -21,4 +21,4 @@ Worked on:
 ***
 
 ### Total time spent
-x hours
+10 hours
