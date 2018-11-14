@@ -23,3 +23,14 @@ description of work done this day:
 * posting "joke" in slack channal now returns a chuch norris joke form this API
 * cleand up the code
 * pushed the code to GitHub
+
+### Day 4 (Wednesday 14 now. 2018) 
+work intervals: [09:30 to 11:30 , 12:30 to 15:00, 18:30 to 22:30]  
+total time: 8 hours  
+description of work done this day:
+* group meting nr. 1
+* refactored some code based on group suggestions
+* made some tests
+* fun with pointers, merges and Golang packages (being ironic)
+* group meting nr. 2
+* made statistic functionality for counting the use of different API requests 
