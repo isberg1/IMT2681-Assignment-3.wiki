@@ -20,13 +20,13 @@ total time: 6,5 hours
 description of work done this day:
 * successfully integrated slack and Dialogflow chat-bot on a permanent basis 
 * got the basic API application(myAPI)on Heroku functioning.
-* posting "joke" in slack channal now returns a chuch norris joke form this API
-* cleand up the code
+* posting "joke" in slack channel now returns a chuch norris joke form this API
+* cleaned up the code
 * pushed the code to GitHub
 
 ### Day 4 (Wednesday 14 now. 2018) 
-work intervals: [09:30 to 11:30 , 12:30 to 15:00, 18:30 to 22:30]  
-total time: 8 hours  
+work intervals: [09:30 to 11:30 , 12:30 to 15:30, 17:30 to 22:30]  
+total time: 10 hours  
 description of work done this day:
 * group meting nr. 1
 * refactored some code based on group suggestions
