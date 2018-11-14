@@ -5,9 +5,19 @@ unassigned:
 * write tests
 * Create new package database, which holds the database methods and functions
 * Integrate new APIs in package handler
+* convert stat functionality for recording the usage of different API functionality to use a DB
 
-alexander:
-* make stat functionality for recording the usage of different API functionality
+Alexander:
+
 
 Mats:    
  * make "/" nicer with HTML - done
+Maring
+* make mongoDB functionality
+* convert his Dog API into dialogflow Format
+
+Per-Kristian 
+* Docker
+
+Kristian
+* Wikipedia API
