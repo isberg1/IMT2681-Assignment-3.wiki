@@ -34,3 +34,10 @@ description of work done this day:
 * fun with pointers, merges and Golang packages (being ironic)
 * group meting nr. 2
 * made statistic functionality for counting the use of different API requests 
+
+### Day 5 (Thursday 15 now. 2018) 
+work intervals: [09:00 to 10:00, 17:00 to 18:00]  
+total time: 2 hours  
+description of work done this day:
+* added program documentation in the README.md file
+* reviewed group project code, and made some suggestions for improvements 
