@@ -19,6 +19,13 @@ Worked on:
  * Created a README for the project and the website (not done).
 
 ***
+### Day 3 - Thursday, 15.11.18
+Time spent: 4 hours
+
+Worked on:    
+ * Tried to create cloud function in google firebase, (could not do it, had to pay).
+ * Tried to use AWS lambda, complicated and could not get it to work.
+ * Tried to create an app to pull recent github commits and post them to Slac, got blocked by the gihtub API. (To many requests).
 
 ### Total time spent
-10 hours
+14 hours
