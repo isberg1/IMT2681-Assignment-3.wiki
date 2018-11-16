@@ -27,5 +27,14 @@ Worked on:
  * Tried to use AWS lambda, complicated and could not get it to work.
  * Tried to create an app to pull recent github commits and post them to Slac, got blocked by the gihtub API. (To many requests).
 
+*** 
+### Day 4 - Friday, 16.11.18
+Time spent: x hours
+
+Worked on:    
+ * Create a website for other people to test our API clients.
+ * The backend is written in go.
+ * Working on the frontend.
+
 ### Total time spent
 14 hours
