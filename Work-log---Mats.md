@@ -36,5 +36,18 @@ Worked on:
  * The backend is written in go.
  * Working on the frontend (go with HTML/CSS, some javascript) (Not done).
 
+***
+### Day 5 - Saturday, 17.11.18
+Time spent: 7 hours 
+
+Worked on:    
+ * Finished the frontend HTML and CSS.
+ * Connected backend to frontend.
+ * Spent many hours trying to serve static files from go, had problems with using the 'mux' http package.
+ * Added more 'tests' to the backend (dog shelter). 
+ * No time to implement "show all dogs" function, but everything else works fine.
+
 ### Total time spent
-20 hours
+27 hours
+
+Not going to dedicate more time to this project.
