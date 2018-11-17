@@ -29,12 +29,12 @@ Worked on:
 
 *** 
 ### Day 4 - Friday, 16.11.18
-Time spent: x hours
+Time spent: 6 hours
 
 Worked on:    
  * Create a website for other people to test our API clients.
  * The backend is written in go.
- * Working on the frontend.
+ * Working on the frontend (go with HTML/CSS, some javascript) (Not done).
 
 ### Total time spent
-14 hours
+20 hours
