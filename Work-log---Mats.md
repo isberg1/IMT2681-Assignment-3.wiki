@@ -25,7 +25,7 @@ Time spent: 4 hours
 Worked on:    
  * Tried to create cloud function in google firebase, (could not do it, had to pay).
  * Tried to use AWS lambda, complicated and could not get it to work.
- * Tried to create an app to pull recent github commits and post them to Slac, got blocked by the gihtub API. (To many requests).
+ * Tried to create an app to pull recent github commits and post them to Slack, got blocked by the gihtub API. (To many requests).
 
 *** 
 ### Day 4 - Friday, 16.11.18
@@ -51,3 +51,11 @@ Worked on:
 27 hours
 
 Not going to dedicate more time to this project.
+
+***
+What I have done in the project: 
+ * Created the dad jokes API and connected it to dialogflow.
+ * Created the giphy (gifs) API and connected it to dialogflow. 
+ * Created the 'testing' webserver (HTML,CSS with go as backend). 
+ * AWS Lambda that I could not get to work. 
+ * Github commit webhook, but after some time I got blocked from it (to many requests). 
