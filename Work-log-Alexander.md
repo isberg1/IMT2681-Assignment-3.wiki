@@ -41,3 +41,18 @@ total time: 2 hours
 description of work done this day:
 * added program documentation in the README.md file
 * reviewed group project code, and made some suggestions for improvements 
+
+### Day 6 (Friday 16 now. 2018) 
+work intervals: [13:00 to 14:00,]  
+total time: 1 hours  
+description of work done this day:
+* project coordination
+
+### Day 17(Sunday 11 now. 2018) 
+work intervals: [10:00 to ,]  
+total time: X hours  
+description of work done this day:
+* code quality work
+* made more tests
+* helped others group members
+* write project rapport
