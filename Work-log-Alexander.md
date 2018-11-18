@@ -47,12 +47,27 @@ work intervals: [13:00 to 14:00,]
 total time: 1 hours  
 description of work done this day:
 * project coordination
+* recruited 2 others to review our project
 
 ### Day 7(Sunday 11 now. 2018) 
-work intervals: [10:00 to 15:00, 16:00 to X]  
-total time: X hours  
+work intervals: [10:00 to 15:00, 16:00 to 21:00, 21:30 to 23:30]  
+total time: 12 hours  
 description of work done this day:
-* code quality work
-* made more tests
+* code quality work( fmt, golint, metalinter, gocyclo, go vet)
+* made tests for Dog api
 * helped others group members
-* write project rapport
+* wrote project rapport
+* made tests for Wiki api
+
+
+### project summery
+total time spent: 37 hours  
+what i have done in this project:  
+* successfully integrated slack and Dialogflow chat-bot on a permanent basis 
+* got the basic API application(myAPI)on Heroku functioning.
+* posting "joke" in slack channel now returns a chuch norris joke form this API
+* project coordinator
+* code quality controll
+* wrote rapport
+* trained and helped others
+
