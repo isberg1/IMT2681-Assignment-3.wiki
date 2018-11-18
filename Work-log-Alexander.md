@@ -48,8 +48,8 @@ total time: 1 hours
 description of work done this day:
 * project coordination
 
-### Day 17(Sunday 11 now. 2018) 
-work intervals: [10:00 to ,]  
+### Day 7(Sunday 11 now. 2018) 
+work intervals: [10:00 to 15:00, 16:00 to X]  
 total time: X hours  
 description of work done this day:
 * code quality work
