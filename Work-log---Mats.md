@@ -50,8 +50,6 @@ Worked on:
 ### Total time spent
 27 hours
 
-Not going to dedicate more time to this project.
-
 ***
 What I have done in the project: 
  * Created the dad jokes API and connected it to dialogflow.
