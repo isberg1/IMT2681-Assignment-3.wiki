@@ -12,12 +12,13 @@ Alexander:
 
 Mats:    
  * make "/" nicer with HTML - done
-Maring
-* make mongoDB functionality
-* convert his Dog API into dialogflow Format
 
-Per-Kristian 
-* Docker
+Martin:
+ * make mongoDB functionality
+ * convert his Dog API into dialogflow Format
 
-Kristian
-* Wikipedia API
+Per-Kristian: 
+ * Docker
+
+Kristian:
+ * Wikipedia API
